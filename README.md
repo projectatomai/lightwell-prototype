@@ -16,6 +16,12 @@ internet dependency. Restart persistence, time zone changes, missed schedules,
 commissioning, secure updates, and real devices are not implemented. The
 transport interface is the seam for a future real Matter adapter.
 
+## Language: Rust first
+
+Rust is our programming language of choice across all of our products, this one included. New apps, features, tools, services and firmware are written in Rust. Web pages may use HTML, CSS and JavaScript where a browser needs them, with Rust compiled to WebAssembly where it fits. Do not start new work in Swift or any other platform-only language.
+
+Status: Written in Python today. A candidate to port to Rust. Keep the working code running until the port is planned.
+
 ## First physical and interoperability milestones
 
 1. Make an unpowered serviceability mock-up. Identify separately replaceable
